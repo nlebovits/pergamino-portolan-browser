@@ -150,8 +150,10 @@ These upstream files carry small supporting edits:
   appears only as the thin rule under the header and over the footer. Use
   text labels, not icon sets. The exceptions are brand marks: the GitHub link
   in the header and the social networks in the footer.
-- Report a defect that every portolan-browser deployment has upstream. Do not
-  patch it here unless a person approves the patch.
+- Fix defects here. Mention an upstream-wide defect in one line in your
+  report. Do not stop to ask about upstream.
+- The approved mock is the spec. Compare a screenshot of the result with it
+  before you report.
 
 ## Verify a change
 
